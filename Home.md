@@ -1,2 +1,2 @@
-Welcome to the crdtrd's mod wiki!
-
+Welcome to the crdtrd's mod wiki!  
+crdtrd's mod strives to give more power to the player in a way that feels vanilla, and is compatible with vanilla clients. One can install this mod on their server and anyone who connects doesn't have to have the mod installed to reap the benefits. This mod also has Mod Menu integration for people who enjoy singleplayer worlds. 
