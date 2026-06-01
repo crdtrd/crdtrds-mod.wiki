@@ -16,5 +16,12 @@ Here I have put an efficiency and fortune book in a chiseled bookshelf, which me
 <img width="854" height="480" alt="2026-05-31_21 12 35" src="https://github.com/user-attachments/assets/c2a85bfe-7fca-4722-9d0d-241b0e8767fc" />  
 
 Consequently this will mean no other enchantments will be available. Trying to enchant armor yields no possible enchantments:  
-<img width="854" height="480" alt="2026-05-31_21 14 36" src="https://github.com/user-attachments/assets/f0deb6bf-e36e-425b-8c42-12e20f27f593" />
+<img width="854" height="480" alt="2026-05-31_21 14 36" src="https://github.com/user-attachments/assets/f0deb6bf-e36e-425b-8c42-12e20f27f593" />  
+
+We can just slap this in a chiseled bookshelf (multiple enchantments on one book do work):  
+<img width="227" height="92" alt="image" src="https://github.com/user-attachments/assets/933475bd-7c08-420c-8f54-b0c43b66b38d" />  
+And we get this:  
+<img width="854" height="480" alt="2026-05-31_21 18 51" src="https://github.com/user-attachments/assets/cefc571e-7ae5-48b9-8a05-aecaa6da94af" />  
+<img width="854" height="480" alt="2026-05-31_21 19 11" src="https://github.com/user-attachments/assets/759d48ff-3b84-472b-b699-f9d06dba90af" />
+
 
