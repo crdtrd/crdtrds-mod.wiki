@@ -27,7 +27,7 @@ And we get this:
 ### Enchantment Selection
 This mod also changes the way enchantments are selected. In vanilla, once an enchantment is applied it is removed from the pool of enchantments to select from in the next random enchantment. This behavior has been removed. The enchantment weights have also been changed to be equal for all enchantments that are possibly applicable to the item. They all have an equal chance of being selected for each roll, and incompatible enchants are not removed from the pool but still are not applied if selected. 
 
-Once you bring enchantment filtering into the mix however, enchantment weights are determined by the summed power level of enchantments in the chiseled bookshelves, giving you granular control over enchantment selection chance. For example, a Protection IV book and a Blast Protection I book will result in a 4/5 chance to get Protection, and a 1/5 chance to get Blast Protection.
+Once you bring enchantment filtering into the mix however, enchantment weights are determined by the summed power level of enchantments in the chiseled bookshelves, giving you granular control over enchantment selection chance. For example, a Protection IV book and a Blast Protection I book will result in a 4/5 chance to get Protection, and a 1/5 chance to get Blast Protection. Adding another instance of Protection IV in the chiseled bookshelves would turn those odds into 8/9 and 1/9.
 
 ### Max Enchantment Powers
 
