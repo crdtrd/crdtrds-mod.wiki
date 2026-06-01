@@ -1,1 +1,1 @@
--
+Let's you use rotten flesh in a composter. Rotten flesh has a 30% chance to add a compost level.
