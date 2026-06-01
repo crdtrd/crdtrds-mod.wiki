@@ -1,1 +1,1 @@
--
+Let's you remove curses from items using the grindstone. It is recommended to enable this if you are using Enchanting Encore, as you may likely find yourself having to deal with cursed enchanted gear. 
