@@ -8,3 +8,13 @@ You can see some enchantment particles coming from bookshelves in the second ais
 The detection area is a 9x9x9 cube centered on the enchanting table. However, the 3x3x9 column in the middle of that cube is an area where bookshelves cannot be detected.  
 <img width="479" height="464" alt="image" src="https://github.com/user-attachments/assets/45f1f263-d5f9-4675-b7ab-c2c96111413c" />  
 Bookshelves can be placed in the red column and not impede detection of other bookshelves. The bookshelves in the column just won't count towards enchantment level. 
+
+### Enchantment Filtering
+Filled bookshelves with enchanted books will filter available enchantments to the enchantments found in those enchanted book.  
+Here I have put an efficiency and fortune book in a chiseled bookshelf, which means I will only get those enchantments when enchanting tools.  
+<img width="854" height="480" alt="2026-05-31_21 12 19" src="https://github.com/user-attachments/assets/2436495e-a635-4791-bb1e-4b0c1fb856ce" />  
+<img width="854" height="480" alt="2026-05-31_21 12 35" src="https://github.com/user-attachments/assets/c2a85bfe-7fca-4722-9d0d-241b0e8767fc" />  
+
+Consequently this will mean no other enchantments will be available. Trying to enchant armor yields no possible enchantments:  
+<img width="854" height="480" alt="2026-05-31_21 14 36" src="https://github.com/user-attachments/assets/f0deb6bf-e36e-425b-8c42-12e20f27f593" />
+
