@@ -82,6 +82,7 @@ In casual mode, the max enchantment level is 50, with each bookshelf adding 1 en
 
 ### Enchantment Availability
 There are min costs to enchantments that determine at what point enchantments are available. The way this is calculated takes factors like tool enchantability and available enchantment level into account, but also has some element of randomness to it. The table below shows the minimum modified enchantment levels (before those calculations take place) as defined in the mod. The effect of those calculations using the below values is that you will see these enchantments start to show up _around_ these enchantment levels (that green number influenced by the number of bookshelves).  
+
 Enchantment filtering also honors this, so if you filter out for example all enchantments except for mending, you must have enough bookshelves still in order to generate that enchantment.  
 | Enchantment           | Min Modified Enchantment Cost (Casual) | Min Modified Enchantment Cost (Pro) |
 |-----------------------|----------------------------------------|-------------------------------------|
