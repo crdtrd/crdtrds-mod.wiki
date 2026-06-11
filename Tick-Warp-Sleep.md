@@ -1,1 +1,1 @@
-You go to bed, and instead of skipping the night, the game speeds up tenfold until you get out of bed or day time comes.
+You go to bed, and instead of skipping the night, the game speeds up tenfold until you get out of bed or the day comes.
