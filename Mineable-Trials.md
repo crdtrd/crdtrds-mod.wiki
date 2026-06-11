@@ -1,1 +1,1 @@
--
+Allows harvesting of trial vaults and trial spawners with iron level silk touch pickaxes and allows vaults to be reused after one hour. Vanilla behavior is
