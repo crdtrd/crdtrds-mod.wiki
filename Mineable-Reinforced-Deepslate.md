@@ -1,1 +1,1 @@
--
+Basically just lets you harvest reinforced deepslate with diamond level silk touch pickaxes. 
