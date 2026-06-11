@@ -1,1 +1,1 @@
--
+Simply unlocks all recipes in the recipe book. This can easily be done in a datapack using /recipe give @a *, but you get this annoying toast notification that appears telling you that you unlocked everything when you join the world. This mod bypasses that toast, so the recipe unlock is seamless and goes without saying.
