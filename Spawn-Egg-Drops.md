@@ -1,1 +1,1 @@
--
+Makes it so spawn eggs have a 0.5% chance to drop from their respective mobs when killed by a player, with that chance increasing by 0.5% per level of looting. 
