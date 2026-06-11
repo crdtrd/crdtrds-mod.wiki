@@ -1,1 +1,1 @@
--
+Basically just lets you harvest bedrock with diamond level silk touch pickaxes. 
